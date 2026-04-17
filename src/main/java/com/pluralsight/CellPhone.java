@@ -55,5 +55,8 @@ public class CellPhone {
     public void setOwner(String owner){
         this.owner = owner;
     }
-//endregion
+    //endregion
+    public String dail(String phoneNumber){
+       return this.owner + "'s phone is calling " + phoneNumber ;
+    }
 }
